@@ -3,7 +3,6 @@ target/
 tests/
 test_outputs
 *.mp4
-examples
 usvg-latest-fork
 test_outputs_browser
 test_outputs_browser_resmil
