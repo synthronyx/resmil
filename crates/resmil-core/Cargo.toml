@@ -4,14 +4,20 @@ version = "3.0.3"
 edition = "2021"
 authors = ["Santosh Kumar <santoshjnvropar@gmail.com>"]
 license = "AGPL-3.0-only"
-description = "SMIL timeline evaluator (parse once, state_at(t) per frame). WASM-safe: no renderer, no fs, no clock."
+description = "SMIL and CSS timeline evaluator (parse once, state_at(t) per frame). WASM-safe: no renderer, no fs, no clock."
+repository = "https://github.com/synthronyx/resmil"
+homepage = "https://framesvg.dev"
+keywords = ["svg", "smil", "animation", "css", "video"]
+categories = ["multimedia::video", "wasm"]
+readme = "../../README.md"
+exclude = ["test_svgs/**", "examples/**"]
 
 [lib]
 name = "resmil_core"
 crate-type = ["lib"]
 
 [dependencies]
-usvg = "0.23"
+usvg = { package = "resmil-usvg", path = "../../usvg-fork", version = "0.23.1" }
 fontdb = "0.9"
 ttf-parser = "0.15"
 rustybuzz = "0.5"

@@ -1,11 +1,7 @@
 [workspace]
-members = ["crates/resmil-core", "crates/resmil-cli", "crates/resmil-wasm"]
+members = ["usvg-fork", "crates/resmil-core", "crates/resmil-cli", "crates/resmil-wasm"]
 resolver = "2"
 
 [workspace.dependencies]
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
-
-# Single source of truth: the vendored usvg fork. All members inherit it.
-[patch.crates-io]
-usvg = { path = "./usvg-fork" }

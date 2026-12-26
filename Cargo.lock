@@ -757,6 +757,7 @@ dependencies = [
  "rayon",
  "regex",
  "resmil-core",
+ "resmil-usvg",
  "roxmltree 0.14.1",
  "serde",
  "serde_json",
@@ -764,7 +765,6 @@ dependencies = [
  "svgtypes 0.15.3",
  "thiserror",
  "ttf-parser 0.15.2",
- "usvg",
  "xmltree",
 ]
 
@@ -778,6 +778,7 @@ dependencies = [
  "once_cell",
  "quick-xml",
  "regex",
+ "resmil-usvg",
  "roxmltree 0.14.1",
  "rustybuzz",
  "serde",
@@ -785,8 +786,32 @@ dependencies = [
  "svgtypes 0.15.3",
  "thiserror",
  "ttf-parser 0.15.2",
- "usvg",
  "xmltree",
+]
+
+[[package]]
+name = "resmil-usvg"
+version = "0.23.1"
+dependencies = [
+ "base64 0.13.1",
+ "data-url",
+ "flate2",
+ "float-cmp",
+ "fontdb",
+ "kurbo 0.8.3",
+ "log",
+ "pico-args",
+ "rctree",
+ "roxmltree 0.14.1",
+ "rustybuzz",
+ "simplecss",
+ "siphasher 0.3.11",
+ "svgtypes 0.8.2",
+ "ttf-parser 0.15.2",
+ "unicode-bidi",
+ "unicode-script",
+ "unicode-vo",
+ "xmlwriter",
 ]
 
 [[package]]
@@ -1192,31 +1217,6 @@ name = "unicode-vo"
 version = "0.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b1d386ff53b415b7fe27b50bb44679e2cc4660272694b7b6f3326d8480823a94"
-
-[[package]]
-name = "usvg"
-version = "0.23.0"
-dependencies = [
- "base64 0.13.1",
- "data-url",
- "flate2",
- "float-cmp",
- "fontdb",
- "kurbo 0.8.3",
- "log",
- "pico-args",
- "rctree",
- "roxmltree 0.14.1",
- "rustybuzz",
- "simplecss",
- "siphasher 0.3.11",
- "svgtypes 0.8.2",
- "ttf-parser 0.15.2",
- "unicode-bidi",
- "unicode-script",
- "unicode-vo",
- "xmlwriter",
-]
 
 [[package]]
 name = "utf8parse"
