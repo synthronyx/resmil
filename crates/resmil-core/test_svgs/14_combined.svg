@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f0f0f0"/>
+  <text x="200" y="30" text-anchor="middle" font-size="16" fill="#333">Test 14: Combined Animations</text>
+  
+  <!-- Opacity + Translate -->
+  <rect id="combo1" x="30" y="60" width="50" height="50" fill="#3498db" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0,0" to="50,0" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="55" y="130" font-size="9" text-anchor="middle">opacity+trans</text>
+  
+  <!-- Opacity + Scale -->
+  <g transform="translate(170, 85)">
+    <rect id="combo2" x="-25" y="-25" width="50" height="50" fill="#e74c3c" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="scale" from="0" to="1" dur="2s" begin="0s" fill="freeze"/>
+    </rect>
+  </g>
+  <text x="170" y="130" font-size="9" text-anchor="middle">opacity+scale</text>
+  
+  <!-- Opacity + Rotate -->
+  <rect id="combo3" x="275" y="60" width="50" height="50" fill="#2ecc71" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 300 85" to="360 300 85" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="300" y="130" font-size="9" text-anchor="middle">opacity+rotate</text>
+  
+  <!-- Translate + Rotate -->
+  <rect id="combo4" x="30" y="160" width="40" height="40" fill="#9b59b6">
+    <animateTransform attributeName="transform" type="translate" from="0,0" to="60,0" dur="2s" begin="0s" fill="freeze" additive="sum"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 50 180" to="180 50 180" dur="2s" begin="0s" fill="freeze" additive="sum"/>
+  </rect>
+  <text x="60" y="220" font-size="9" text-anchor="middle">trans+rotate</text>
+  
+  <!-- Scale + Rotate -->
+  <g transform="translate(170, 180)">
+    <rect id="combo5" x="-20" y="-20" width="40" height="40" fill="#f39c12">
+      <animateTransform attributeName="transform" type="scale" from="0.5" to="1.5" dur="2s" begin="0s" fill="freeze" additive="sum"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="180" dur="2s" begin="0s" fill="freeze" additive="sum"/>
+    </rect>
+  </g>
+  <text x="170" y="220" font-size="9" text-anchor="middle">scale+rotate</text>
+  
+  <!-- Color + Opacity -->
+  <rect id="combo6" x="275" y="160" width="50" height="50" fill="#3498db" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0s" fill="freeze"/>
+    <animate attributeName="fill" from="#3498db" to="#e74c3c" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="300" y="220" font-size="9" text-anchor="middle">color+opacity</text>
+  
+  <!-- Draw + Color -->
+  <path id="combo7" d="M 30 260 L 130 260" stroke="#3498db" stroke-width="4" fill="none" stroke-dasharray="100" stroke-dashoffset="100">
+    <animate attributeName="stroke-dashoffset" from="100" to="0" dur="2s" begin="0s" fill="freeze"/>
+    <animate attributeName="stroke" from="#3498db" to="#e74c3c" dur="2s" begin="0s" fill="freeze"/>
+  </path>
+  <text x="80" y="285" font-size="9" text-anchor="middle">draw+color</text>
+</svg>

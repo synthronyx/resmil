@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bg_gradient" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E9ECEF" />
+    </radialGradient>
+
+    <pattern id="dot_grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="20" r="1.5" fill="#CED4DA" opacity="0.6" />
+    </pattern>
+
+    <!-- Plant Gradients -->
+    <linearGradient id="leaf_grad_left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2ECC71" />
+      <stop offset="100%" stop-color="#27AE60" />
+    </linearGradient>
+    
+    <linearGradient id="leaf_grad_right" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58D68D" />
+      <stop offset="100%" stop-color="#229954" />
+    </linearGradient>
+
+    <linearGradient id="leaf_grad_center" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#28B463" />
+      <stop offset="100%" stop-color="#1D8348" />
+    </linearGradient>
+
+    <linearGradient id="pot_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#DEE2E6" />
+    </linearGradient>
+
+    <!-- Flow Elements Gradients -->
+    <linearGradient id="sun_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1C40F" />
+      <stop offset="100%" stop-color="#F39C12" />
+    </linearGradient>
+    
+    <linearGradient id="water_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5DADE2" />
+      <stop offset="100%" stop-color="#2980B9" />
+    </linearGradient>
+
+    <linearGradient id="air_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76D7C4" />
+      <stop offset="100%" stop-color="#1ABC9C" />
+    </linearGradient>
+
+    <!-- Shadows -->
+    <filter id="soft_shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.08" />
+    </filter>
+
+    <filter id="glow_shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#2ECC71" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <g id="camera_root">
+    <!-- Background -->
+    <rect id="bg_base" width="1920" height="1080" fill="url(#bg_gradient)" />
+    <rect id="bg_pattern" width="1920" height="1080" fill="url(#dot_grid)" />
+
+    <!-- Ambient Geometric Decorations -->
+    <g id="ambient_decorations" opacity="0.4">
+      <circle cx="200" cy="150" r="150" fill="none" stroke="#E5E8E8" stroke-width="2" />
+      <circle cx="1720" cy="900" r="250" fill="none" stroke="#E5E8E8" stroke-width="2" />
+      <path d="M1600 200 L1650 250 M1650 200 L1600 250" stroke="#D5DBDB" stroke-width="3" stroke-linecap="round" />
+      <path d="M250 850 L300 900 M300 850 L250 900" stroke="#D5DBDB" stroke-width="3" stroke-linecap="round" />
+    </g>
+
+    <!-- Diagram Container (Translates up slightly for final text) -->
+    <g id="diagram_container" transform="translate(960, 540)">
+      <animateTransform 
+        attributeName="transform" 
+        type="translate" 
+        values="960 540; 960 460" 
+        begin="3.39s" 
+        dur="0.8s" 
+        calcMode="spline" 
+        keyTimes="0;1" 
+        keySplines="0.25 0.1 0.25 1" 
+        fill="freeze" />
+
+      <!-- Animation 2: Flow Elements (Water, Sunlight, Air) -->
+      
+      <!-- WATER FLOW -->
+      <g id="water_flow_group" opacity="0">
+        <animate attributeName="opacity" values="0;1" begin="3.8s" dur="0.6s" fill="freeze" />
+        
+        <!-- Animated Flow Line -->
+        <path d="M -250 280 C -150 280 -100 200 -30 140" fill="none" stroke="url(#water_grad)" stroke-width="8" stroke-dasharray="16 12" stroke-linecap="round">
+          <animate attributeName="stroke-dashoffset" values="56;0" dur="1.5s" repeatCount="indefinite" />
+        </path>
+        
+        <!-- Water Label Badge -->
+        <g transform="translate(-250, 280)">
+          <rect x="-90" y="-30" width="170" height="60" rx="30" fill="#EBF5FB" filter="url(#soft_shadow)" />
+          <circle cx="-70" cy="0" r="18" fill="url(#water_grad)" />
+          <path d="M -40 -8 Q -34 0 -40 8 Q -46 0 -40 -8" fill="#FFFFFF" />
+          <text x="0" y="8" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="24" fill="#2980B9" text-anchor="middle" letter-spacing="1">WATER</text>
+        </g>
+      </g>
+
+      <!-- SUNLIGHT FLOW -->
+      <g id="sunlight_flow_group" opacity="0">
+        <animate attributeName="opacity" values="0;1" begin="3.4s" dur="0.6s" fill="freeze" />
+        
+        <!-- Animated Flow Line -->
+        <path d="M 300 -220 C 150 -220 100 -120 40 -50" fill="none" stroke="url(#sun_grad)" stroke-width="8" stroke-dasharray="16 12" stroke-linecap="round">
+          <animate attributeName="stroke-dashoffset" values="56;0" dur="1.5s" repeatCount="indefinite" />
+        </path>
+        
+        <!-- Sunlight Label Badge -->
+        <g transform="translate(300, -220)">
+          <rect x="-95" y="-30" width="180" height="60" rx="30" fill="#FEF9E7" filter="url(#soft_shadow)" />
+          <circle cx="-75" cy="0" r="18" fill="url(#sun_grad)" />
+          <circle cx="-75" cy="0" r="8" fill="#FFFFFF" />
+          <path d="M -55 -12 L -55 -15 M -55 12 L -55 15 M -43 0 L -40 0 M -67 0 L -70 0 M -46 -9 L -44 -11 M -64 9 L -66 11 M -46 9 L -44 11 M -64 -9 L -66 -11" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+          <text x="10" y="8" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="24" fill="#D4AC0D" text-anchor="middle" letter-spacing="1">SUNLIGHT</text>
+        </g>
+      </g>
+
+      <!-- AIR (CO2) FLOW -->
+      <g id="air_flow_group" opacity="0">
+        <animate attributeName="opacity" values="0;1" begin="3.6s" dur="0.6s" fill="freeze" />
+        
+        <!-- Animated Flow Line -->
+        <path d="M -320 -180 C -150 -180 -100 -100 -40 -30" fill="none" stroke="url(#air_grad)" stroke-width="8" stroke-dasharray="16 12" stroke-linecap="round">
+          <animate attributeName="stroke-dashoffset" values="56;0" dur="1.5s" repeatCount="indefinite" />
+        </path>
+        
+        <!-- Air Label Badge -->
+        <g transform="translate(-320, -180)">
+          <rect x="-145" y="-30" width="290" height="60" rx="30" fill="#E8F8F5" filter="url(#soft_shadow)" />
+          <circle cx="-120" cy="0" r="18" fill="url(#air_grad)" />
+          <path d="M -85 -4 Q -75 -10 -65 -4 M -85 4 Q -75 10 -65 4" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+          <text x="15" y="8" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="24" fill="#16A085" text-anchor="middle" letter-spacing="1">CARBON DIOXIDE</text>
+        </g>
+      </g>
+
+      <!-- Animation 1: Main Plant Icon -->
+      <g id="plant_main_icon" opacity="0">
+        <!-- Fade in and scale up -->
+        <animate attributeName="opacity" values="0;1" begin="0s" dur="0.8s" fill="freeze" />
+        <animateTransform 
+          attributeName="transform" 
+          type="scale" 
+          values="0; 1.05; 1" 
+          begin="0s" 
+          dur="1s" 
+          calcMode="spline" 
+          keyTimes="0; 0.6; 1" 
+          keySplines="0.25 0.1 0.25 1; 0.25 0.1 0.25 1" 
+          fill="freeze" />
+
+        <!-- Continuous Pulse Animation -->
+        <g id="plant_pulse">
+          <animateTransform 
+            attributeName="transform" 
+            type="scale" 
+            values="1; 1.02; 1" 
+            begin="1s" 
+            dur="4s" 
+            repeatCount="indefinite" />
+
+          <!-- Floor Shadow -->
+          <ellipse cx="0" cy="180" rx="70" ry="12" fill="#000000" opacity="0.1" />
+
+          <!-- Plant Pot -->
+          <path d="M -50 80 L 50 80 L 35 170 C 35 175 30 180 0 180 C -30 180 -35 175 -35 170 Z" fill="url(#pot_grad)" filter="url(#soft_shadow)" />
+          <path d="M -60 60 C -60 55 -55 50 0 50 C 55 50 60 55 60 60 L 55 80 L -55 80 Z" fill="#FFFFFF" filter="url(#soft_shadow)" />
+          <path d="M -50 80 L 50 80" stroke="#DEE2E6" stroke-width="2" />
+
+          <!-- Plant Stem -->
+          <path d="M 0 60 Q -10 -20 5 -90" fill="none" stroke="#229954" stroke-width="10" stroke-linecap="round" />
+          
+          <!-- Back Leaf (Right) -->
+          <path d="M 5 -60 C 40 -80 80 -40 90 -90 C 70 -110 30 -100 5 -60" fill="url(#leaf_grad_center)" filter="url(#soft_shadow)" />
+          <!-- Vein -->
+          <path d="M 5 -60 Q 45 -70 80 -80" fill="none" stroke="#1D8348" stroke-width="2" opacity="0.5" stroke-linecap="round" />
+
+          <!-- Side Leaf (Left) -->
+          <path d="M -2 -20 C -40 -40 -90 10 -100 -40 C -70 -70 -30 -50 -2 -20" fill="url(#leaf_grad_center)" filter="url(#soft_shadow)" />
+          <!-- Vein -->
+          <path d="M -2 -20 Q -45 -30 -90 -35" fill="none" stroke="#196F3D" stroke-width="2" opacity="0.5" stroke-linecap="round" />
+
+          <!-- Front Top Leaf (Center) -->
+          <path d="M 5 -80 C -30 -130 5 -190 30 -210 C 50 -160 35 -120 5 -80" fill="url(#leaf_grad_center)" filter="url(#soft_shadow)" />
+          <!-- Vein -->
+          <path d="M 5 -80 Q 15 -140 25 -195" fill="none" stroke="#1E8449" stroke-width="2" opacity="0.5" stroke-linecap="round" />
+        </g>
+      </g>
+    </g>
+
+    <!-- Animation 3: Title Reveal -->
+    <g id="title_container" transform="translate(960, 880)" opacity="0">
+      <animate attributeName="opacity" values="0;1" begin="6.94s" dur="0.8s" fill="freeze" />
+      <animateTransform 
+        attributeName="transform" 
+        type="translate" 
+        values="960 920; 960 880" 
+        begin="6.94s" 
+        dur="0.8s" 
+        calcMode="spline" 
+        keyTimes="0;1" 
+        keySplines="0.25 0.1 0.25 1" 
+        fill="freeze" />
+
+      <!-- Title Background Pill -->
+      <rect x="-380" y="-70" width="760" height="140" rx="70" fill="#FFFFFF" filter="url(#soft_shadow)" />
+      
+      <!-- Subtle Highlight Outline -->
+      <rect x="-380" y="-70" width="760" height="140" rx="70" fill="none" stroke="#2ECC71" stroke-width="3" opacity="0.3" />
+
+      <!-- Text -->
+      <text y="20" font-family="'Segoe UI', 'Inter', sans-serif" font-weight="800" font-size="64" fill="#2C3E50" text-anchor="middle" letter-spacing="8">
+        PHOTOSYNTHESIS
+      </text>
+
+      <!-- Animated Glow Highlight Underline -->
+      <line x1="-280" y1="40" x2="280" y2="40" stroke="#2ECC71" stroke-width="6" stroke-linecap="round" stroke-dasharray="560" stroke-dashoffset="560" filter="url(#glow_shadow)">
+        <animate 
+          attributeName="stroke-dashoffset" 
+          values="560;0" 
+          begin="7.4s" 
+          dur="1s" 
+          calcMode="spline" 
+          keyTimes="0;1" 
+          keySplines="0.25 0.1 0.25 1" 
+          fill="freeze" />
+      </line>
+    </g>
+
+  </g>
+</svg>

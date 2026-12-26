@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#0d1117"/>
+
+  <!-- Ellipse with animated rx -->
+  <ellipse id="e1" cx="130" cy="150" rx="30" ry="60" fill="#58a6ff" opacity="0.8">
+    <animate attributeName="rx" from="30" to="90" dur="2s" repeatCount="indefinite"
+             fill="freeze"/>
+  </ellipse>
+
+  <!-- Ellipse with animated ry -->
+  <ellipse id="e2" cx="280" cy="150" rx="60" ry="30" fill="#f78166" opacity="0.8">
+    <animate attributeName="ry" from="30" to="90" dur="2s" repeatCount="indefinite"
+             fill="freeze"/>
+  </ellipse>
+
+  <!-- Ellipse with both rx and ry animating (breathing effect) -->
+  <ellipse id="e3" cx="200" cy="300" rx="40" ry="40" fill="#7ee787" opacity="0.7">
+    <animate attributeName="rx" values="40;80;40" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="ry" values="40;20;40" dur="3s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- Rect with animated rx (rounded corners) -->
+  <rect id="r1" x="50" y="260" width="80" height="80" rx="0" fill="#d2a8ff" opacity="0.8">
+    <animate attributeName="rx" from="0" to="40" dur="2s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="200" y="390" text-anchor="middle" fill="#8b949e" font-size="12" font-family="sans-serif">
+    26: rx/ry Ellipse Animation
+  </text>
+</svg>

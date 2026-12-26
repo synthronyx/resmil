@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f5f5f5"/>
+  <defs>
+    <symbol id="sym" viewBox="0 0 100 100">
+      <rect x="5" y="5" width="90" height="90" rx="12" fill="currentColor"/>
+      <circle cx="50" cy="50" r="26" fill="#ffffff" fill-opacity="0.8"/>
+    </symbol>
+  </defs>
+  <use href="#sym" x="35" y="30" width="90" height="90" color="#e94560">
+    <animate attributeName="x" values="25;45" dur="2s" fill="freeze"/>
+  </use>
+  <use href="#sym" x="160" y="30" width="90" height="90" color="#4a90d9"/>
+  <use href="#sym" x="285" y="30" width="90" height="90" color="#f5c542" transform="rotate(12 330 75)"/>
+  <image x="40" y="160" width="120" height="90" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABICAIAAACGBWc0AAADpUlEQVR4nO2crW4bQRSFr6NVQUMSUhpmGhRSWikkb7BGplGkPkulqtTIjxBSqbTEqNSsNKQmCSgqGGm0mt8799zpjsc+JP7ZOdr5fM/Maq6UxTiOdFZcAxE979/Z94fdZr6baU6r1erC+ejqbj3LrTSrC/Kq5sxoqsH8Oew2Uy7mdTZuL/dRlB++zxDVhy/72FfPn5cyz8G+chgR0dXdOsgowcW/5j+QSnDxryklNUzfGBxOKU0ZcdA4MkMqYeKgCQ7hY3IXaQotSQaZgI4VMjYmAR3B2AAgCq0++MqtywihU+QQBkREh93GwbT8A96SGiOcDt8nCsjIZwRiwhlp0WG6ZQC93K/31+6HMzLSpcPxzAAy2l+TgwmP27EoBcj5qX1GYkyyIqpRPllnVgVZqcetfUUBxX5krbiVFlG98kn7l1WQlWLcGpcQEJ1M3OSA6DR2NwiQUd9xUwBEXcdNBxD1G7coINkJDj9upf7iI0HQX62CrDqLWwqQ+BgwGzeZc70iSjjrV5BVH7tbBhB4lhyMG+JZo4jSnvkKwhk5mMDTW11GWTdWxPCehM8IwaTFiOPDXYNwRrqNAJwR06FgkUYYmbF+I2AuRvyxQ/6Sicw8i45yfKyyNndQZp5FR0VQZ5UpO2dxb57f5ubIzrlub14gJHTZNrdANR4CKj4ochRrc7ejmQFRnTa3ouYHRNq7m66aAGTUZtwaAkRNxq0tQNRe3KBt/u3np9hX7z/+QJxlD5O3m6fYV7/WX2V3IgGU4OJfIybFf5hMcPGvKSVVBoiDJjhEhin7MMlB48gM4WMqWIMEdFTGxnY3AR0r/lguIGSGuEON3Y3JiAUIp4P7+Lvb72+v4P1wGOUBadFRcfMZgZiyjDKAdOngnrebp5vHS+fDqoyae1Dk6Obx0sGExy2mFKAa5YM4Oz+1z0iMKVFER1lBVupx8xUFVK98ZP6xH1krbjH/464gK8W4OeoEEFWLWz+AqM7u1hUgI924dQiIVOPWJyDSi1sUEHgkmFWpv+xIkB+3mH+3FWQFxi0FqF4RyZzF58rZuCWc+68gK9nulgFUo4gQT3ERGQXjlvbMV5AuI9wNZ+RgSp/esiKmxUjLB2REXikl2tzcNQifm24l4oyYjYCCRRqZYY21DGFkxnLa3GWNQzPPoqOcqg+cZp5FDTIfa7rNLWk92znX680Xyc5Z3JtPtLkX4zhut1uN++xBDqaH5d8TelDkyF+5F+d/E5jWPwUfAadmxzCyAAAAAElFTkSuQmCC"/>
+  <image x="220" y="160" width="140" height="90" preserveAspectRatio="none" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABICAIAAACGBWc0AAADpUlEQVR4nO2crW4bQRSFr6NVQUMSUhpmGhRSWikkb7BGplGkPkulqtTIjxBSqbTEqNSsNKQmCSgqGGm0mt8799zpjsc+JP7ZOdr5fM/Maq6UxTiOdFZcAxE979/Z94fdZr6baU6r1erC+ejqbj3LrTSrC/Kq5sxoqsH8Oew2Uy7mdTZuL/dRlB++zxDVhy/72FfPn5cyz8G+chgR0dXdOsgowcW/5j+QSnDxryklNUzfGBxOKU0ZcdA4MkMqYeKgCQ7hY3IXaQotSQaZgI4VMjYmAR3B2AAgCq0++MqtywihU+QQBkREh93GwbT8A96SGiOcDt8nCsjIZwRiwhlp0WG6ZQC93K/31+6HMzLSpcPxzAAy2l+TgwmP27EoBcj5qX1GYkyyIqpRPllnVgVZqcetfUUBxX5krbiVFlG98kn7l1WQlWLcGpcQEJ1M3OSA6DR2NwiQUd9xUwBEXcdNBxD1G7coINkJDj9upf7iI0HQX62CrDqLWwqQ+BgwGzeZc70iSjjrV5BVH7tbBhB4lhyMG+JZo4jSnvkKwhk5mMDTW11GWTdWxPCehM8IwaTFiOPDXYNwRrqNAJwR06FgkUYYmbF+I2AuRvyxQ/6Sicw8i45yfKyyNndQZp5FR0VQZ5UpO2dxb57f5ubIzrlub14gJHTZNrdANR4CKj4ochRrc7ejmQFRnTa3ouYHRNq7m66aAGTUZtwaAkRNxq0tQNRe3KBt/u3np9hX7z/+QJxlD5O3m6fYV7/WX2V3IgGU4OJfIybFf5hMcPGvKSVVBoiDJjhEhin7MMlB48gM4WMqWIMEdFTGxnY3AR0r/lguIGSGuEON3Y3JiAUIp4P7+Lvb72+v4P1wGOUBadFRcfMZgZiyjDKAdOngnrebp5vHS+fDqoyae1Dk6Obx0sGExy2mFKAa5YM4Oz+1z0iMKVFER1lBVupx8xUFVK98ZP6xH1krbjH/464gK8W4OeoEEFWLWz+AqM7u1hUgI924dQiIVOPWJyDSi1sUEHgkmFWpv+xIkB+3mH+3FWQFxi0FqF4RyZzF58rZuCWc+68gK9nulgFUo4gQT3ERGQXjlvbMV5AuI9wNZ+RgSp/esiKmxUjLB2REXikl2tzcNQifm24l4oyYjYCCRRqZYY21DGFkxnLa3GWNQzPPoqOcqg+cZp5FDTIfa7rNLWk92znX680Xyc5Z3JtPtLkX4zhut1uN++xBDqaH5d8TelDkyF+5F+d/E5jWPwUfAadmxzCyAAAAAElFTkSuQmCC" opacity="0.6">
+    <animate attributeName="opacity" values="0.2;1" dur="2s" fill="freeze"/>
+  </image>
+  <text x="200" y="288" text-anchor="middle" font-family="Liberation Sans" font-size="14" fill="#333">symbol + use, embedded image (slice / none)</text>
+</svg>

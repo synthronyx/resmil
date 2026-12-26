@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f0f0f0"/>
+  <text x="200" y="30" text-anchor="middle" font-size="16" fill="#333">Test 12: Easing / calcMode</text>
+  
+  <!-- Linear (default) -->
+  <rect id="ease1" x="30" y="60" width="30" height="30" fill="#3498db">
+    <animateTransform attributeName="transform" type="translate" from="0,0" to="100,0" dur="2s" begin="0s" fill="freeze" calcMode="linear"/>
+  </rect>
+  <text x="80" y="105" font-size="10" text-anchor="middle">linear</text>
+  
+  <!-- Discrete -->
+  <rect id="ease2" x="180" y="60" width="30" height="30" fill="#e74c3c">
+    <animateTransform attributeName="transform" type="translate" from="0,0" to="100,0" dur="2s" begin="0s" fill="freeze" calcMode="discrete"/>
+  </rect>
+  <text x="230" y="105" font-size="10" text-anchor="middle">discrete</text>
+  
+  <!-- Paced -->
+  <rect id="ease3" x="30" y="130" width="30" height="30" fill="#2ecc71">
+    <animateTransform attributeName="transform" type="translate" values="0,0;50,30;100,0" dur="2s" begin="0s" fill="freeze" calcMode="paced"/>
+  </rect>
+  <text x="80" y="175" font-size="10" text-anchor="middle">paced</text>
+  
+  <!-- Spline (easeInOut) -->
+  <rect id="ease4" x="180" y="130" width="30" height="30" fill="#9b59b6">
+    <animateTransform attributeName="transform" type="translate" from="0,0" to="100,0" dur="2s" begin="0s" fill="freeze" calcMode="spline" keySplines="0.42 0 0.58 1"/>
+  </rect>
+  <text x="230" y="175" font-size="10" text-anchor="middle">spline easeInOut</text>
+  
+  <!-- Spline (easeIn) -->
+  <rect id="ease5" x="30" y="200" width="30" height="30" fill="#f39c12">
+    <animateTransform attributeName="transform" type="translate" from="0,0" to="100,0" dur="2s" begin="0s" fill="freeze" calcMode="spline" keySplines="0.42 0 1 1"/>
+  </rect>
+  <text x="80" y="245" font-size="10" text-anchor="middle">easeIn</text>
+  
+  <!-- Spline (easeOut) -->
+  <rect id="ease6" x="180" y="200" width="30" height="30" fill="#1abc9c">
+    <animateTransform attributeName="transform" type="translate" from="0,0" to="100,0" dur="2s" begin="0s" fill="freeze" calcMode="spline" keySplines="0 0 0.58 1"/>
+  </rect>
+  <text x="230" y="245" font-size="10" text-anchor="middle">easeOut</text>
+  
+  <!-- keyTimes -->
+  <rect id="ease7" x="30" y="260" width="30" height="20" fill="#e74c3c">
+    <animate attributeName="opacity" values="0;1;0.5;1" keyTimes="0;0.2;0.5;1" dur="3s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="80" y="285" font-size="10" text-anchor="middle">keyTimes</text>
+</svg>

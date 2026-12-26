@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Phase 2 regression: skew additive=sum composes with base transform -->
+  <rect x="0" y="120" width="60" height="40" fill="#e94560" transform="translate(150 60)">
+    <animateTransform attributeName="transform" type="skewX" values="0;40" dur="2s" additive="sum" fill="freeze"/>
+  </rect>
+  <rect x="0" y="0" width="60" height="40" fill="#0f3460" transform="translate(150 180)">
+    <animateTransform attributeName="transform" type="skewY" values="0;-30" dur="2s" additive="sum" fill="freeze"/>
+  </rect>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f5f5f5"/>
+  <rect id="r1" x="25" y="50" width="50" height="50" fill="#e94560">
+    <animate attributeName="x" from="25" to="180" dur="2s" begin="0s;1s" repeatDur="1.5s" min="0.4s" max="1.2s" fill="freeze"/>
+  </rect>
+  <rect id="r2" x="25" y="140" width="50" height="50" fill="#4a90d9">
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="2s" begin="0.2s" restart="whenNotActive" fill="remove"/>
+  </rect>
+  <rect id="r3" x="25" y="230" width="50" height="50" fill="#2e9e6b">
+    <animate attributeName="x" from="25" to="180" dur="1s" begin="r1.end" fill="freeze"/>
+  </rect>
+  <text x="200" y="290" text-anchor="middle" font-family="Liberation Sans" font-size="14" fill="#333">repeatDur, min/max, restart, fill=remove, syncbase begin</text>
+</svg>

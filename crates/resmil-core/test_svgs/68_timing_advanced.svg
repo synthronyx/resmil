@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="0 0 400 300">
+  <!-- negative begin, fractional repeatCount, nonuniform keyTimes -->
+  <rect x="0" y="30" width="40" height="40" fill="#e94560">
+    <animate attributeName="x" values="0;300" dur="2s" begin="-0.5s" fill="freeze"/>
+  </rect>
+  <rect x="20" y="120" width="60" height="60" fill="#0f3460">
+    <animate attributeName="opacity" values="0.2;1" dur="2s" repeatCount="0.5" fill="freeze"/>
+  </rect>
+  <circle cx="60" cy="240" r="18" fill="#2e9e6b">
+    <animate attributeName="cx" values="60;340;180" keyTimes="0;0.75;1" dur="2s" fill="freeze"/>
+  </circle>
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#16213e"/>
+  <text x="30" y="70" font-size="24" fill="#f5c542" textLength="200" lengthAdjust="spacingAndGlyphs">Resmil textLength
+    <animate attributeName="textLength" values="200;320" dur="2s" fill="freeze"/>
+  </text>
+  <text x="30" y="140" font-size="22" fill="#e94560" letter-spacing="2">letter spacing
+    <animate attributeName="letter-spacing" values="2;10" dur="2s" fill="freeze"/>
+  </text>
+  <text x="30" y="210" font-size="22" fill="#2e9e6b"><tspan dx="0">tspan </tspan><tspan dx="30" dy="-12">offset</tspan><tspan dx="20" dy="12">again</tspan></text>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Phase 2 regression: dimension animations compose with base transform -->
+  <rect x="10" y="10" width="20" height="20" fill="#e94560" transform="translate(60 40)">
+    <animate attributeName="width" values="20;120" dur="2s" fill="freeze"/>
+  </rect>
+  <rect x="10" y="90" width="50" height="30" fill="#0f3460" transform="translate(60 40)">
+    <animate attributeName="x" values="10;110" dur="2s" fill="freeze"/>
+  </rect>
+  <circle cx="0" cy="0" r="5" fill="#f5c542" transform="translate(300 200)">
+    <animate attributeName="r" values="5;40" dur="2s" fill="freeze"/>
+  </circle>
+  <rect x="200" y="180" width="120" height="80" fill="#2e9e6b" transform="rotate(20 260 220)">
+    <animate attributeName="height" values="80;30" dur="2s" fill="freeze"/>
+  </rect>
+</svg>

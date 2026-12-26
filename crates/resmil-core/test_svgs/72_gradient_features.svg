@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="base" x1="0" x2="1">
+      <stop offset="0" stop-color="#e94560"/>
+      <stop offset="1" stop-color="#f5c542"/>
+    </linearGradient>
+    <linearGradient id="reflect" href="#base" x1="0" y1="0" x2="0.6" y2="0" spreadMethod="reflect">
+      <animate attributeName="x2" values="0.6;1" dur="2s" fill="freeze"/>
+    </linearGradient>
+    <radialGradient id="rad" gradientUnits="userSpaceOnUse" cx="310" cy="90" r="75">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#0f3460"/>
+    </radialGradient>
+  </defs>
+  <rect x="20" y="40" width="200" height="190" fill="url(#reflect)"/>
+  <rect x="250" y="10" width="130" height="160" fill="url(#rad)"/>
+  <circle cx="100" cy="260" r="30" fill="url(#base)" opacity="0.9"/>
+</svg>

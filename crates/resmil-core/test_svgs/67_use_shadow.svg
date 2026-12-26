@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <rect id="shadowrect" x="0" y="0" width="70" height="50" fill="#e94560">
+      <animate attributeName="opacity" values="1;0.2" dur="2s" fill="freeze"/>
+      <animate attributeName="x" values="0;30" dur="2s" fill="freeze"/>
+    </rect>
+  </defs>
+  <use href="#shadowrect" x="40" y="60"/>
+  <use href="#shadowrect" x="220" y="160"/>
+</svg>

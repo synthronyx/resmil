@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f5f5f5"/>
+  <defs>
+    <linearGradient id="base" x1="0" x2="1">
+      <stop offset="0" stop-color="#e94560"/>
+      <stop offset="1" stop-color="#f5c542"/>
+    </linearGradient>
+    <linearGradient id="g1" href="#base" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="0" spreadMethod="repeat" gradientTransform="rotate(20 0.5 0.5)"/>
+    <radialGradient id="g2" cx="0.5" cy="0.5" r="0.5" fx="0.3" fy="0.35" spreadMethod="reflect">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#0f3460"/>
+    </radialGradient>
+    <linearGradient id="g3" gradientUnits="userSpaceOnUse" x1="20" y1="20" x2="200" y2="200" spreadMethod="pad">
+      <stop offset="0" stop-color="#2e9e6b">
+        <animate attributeName="stop-color" values="#2e9e6b;#e94560" dur="2s" fill="freeze"/>
+      </stop>
+      <stop offset="1" stop-color="#4a90d9"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="40" width="170" height="100" fill="url(#g1)"/>
+  <rect x="210" y="40" width="170" height="100" fill="url(#g2)"/>
+  <rect x="20" y="160" width="360" height="90" fill="url(#g3)"/>
+  <text x="200" y="285" text-anchor="middle" font-family="Liberation Sans" font-size="14" fill="#333">gradientTransform, spreadMethod repeat/reflect, focal point</text>
+</svg>

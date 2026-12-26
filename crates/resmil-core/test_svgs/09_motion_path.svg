@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f0f0f0"/>
+  <text x="200" y="30" text-anchor="middle" font-size="16" fill="#333">Test 09: Motion Path Animation</text>
+  
+  <defs>
+    <!-- Straight line path -->
+    <path id="path1" d="M 30,70 L 180,70" fill="none" stroke="#ccc" stroke-width="1"/>
+    <!-- Curved path -->
+    <path id="path2" d="M 220,70 Q 280,30 340,70 T 380,70" fill="none" stroke="#ccc" stroke-width="1"/>
+    <!-- Circle path -->
+    <path id="path3" d="M 100,200 A 40,40 0 1,1 100,199.9" fill="none" stroke="#ccc" stroke-width="1"/>
+    <!-- Complex path -->
+    <path id="path4" d="M 250,180 L 300,150 L 350,180 L 350,230 L 250,230 Z" fill="none" stroke="#ccc" stroke-width="1"/>
+  </defs>
+  
+  <!-- Show paths -->
+  <use href="#path1"/>
+  <use href="#path2"/>
+  <use href="#path3"/>
+  <use href="#path4"/>
+  
+  <!-- Straight line motion -->
+  <circle id="ball1" r="10" fill="#3498db">
+    <animateMotion dur="2s" begin="0s" fill="freeze">
+      <mpath href="#path1"/>
+    </animateMotion>
+  </circle>
+  <text x="105" y="95" font-size="10" text-anchor="middle">straight</text>
+  
+  <!-- Curved motion -->
+  <circle id="ball2" r="10" fill="#e74c3c">
+    <animateMotion dur="2s" begin="0s" fill="freeze">
+      <mpath href="#path2"/>
+    </animateMotion>
+  </circle>
+  <text x="300" y="95" font-size="10" text-anchor="middle">curve</text>
+  
+  <!-- Circle motion with rotate auto -->
+  <polygon id="arrow1" points="-5,-5 10,0 -5,5" fill="#2ecc71">
+    <animateMotion dur="3s" begin="0s" fill="freeze" rotate="auto">
+      <mpath href="#path3"/>
+    </animateMotion>
+  </polygon>
+  <text x="100" y="260" font-size="10" text-anchor="middle">circle+rotate</text>
+  
+  <!-- Complex path motion -->
+  <rect id="box1" x="-8" y="-8" width="16" height="16" fill="#9b59b6">
+    <animateMotion dur="3s" begin="0s" fill="freeze">
+      <mpath href="#path4"/>
+    </animateMotion>
+  </rect>
+  <text x="300" y="260" font-size="10" text-anchor="middle">complex</text>
+</svg>

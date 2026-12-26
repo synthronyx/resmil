@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f0f0f0"/>
+  <text x="200" y="30" text-anchor="middle" font-size="16" fill="#333">Test 06: Color Animation</text>
+  
+  <!-- Fill color change -->
+  <rect id="color1" x="50" y="60" width="80" height="80" fill="#3498db">
+    <animate attributeName="fill" from="#3498db" to="#e74c3c" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="90" y="160" text-anchor="middle" font-size="10">fill blue→red</text>
+  
+  <!-- Stroke color change -->
+  <rect id="color2" x="160" y="60" width="80" height="80" fill="none" stroke="#3498db" stroke-width="4">
+    <animate attributeName="stroke" from="#3498db" to="#2ecc71" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="200" y="160" text-anchor="middle" font-size="10">stroke</text>
+  
+  <!-- Fill with keyframe colors -->
+  <rect id="color3" x="270" y="60" width="80" height="80" fill="#3498db">
+    <animate attributeName="fill" values="#3498db;#e74c3c;#2ecc71;#f39c12" dur="3s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="310" y="160" text-anchor="middle" font-size="10">keyframes</text>
+  
+  <!-- Circle fill -->
+  <circle id="color4" cx="90" cy="220" r="35" fill="#9b59b6">
+    <animate attributeName="fill" from="#9b59b6" to="#1abc9c" dur="2s" begin="0s" fill="freeze"/>
+  </circle>
+  <text x="90" y="275" text-anchor="middle" font-size="10">circle</text>
+  
+  <!-- Path stroke color -->
+  <path id="color5" d="M 160 190 L 240 190 L 200 250 Z" stroke="#e74c3c" stroke-width="3" fill="none">
+    <animate attributeName="stroke" from="#e74c3c" to="#3498db" dur="2s" begin="0s" fill="freeze"/>
+  </path>
+  <text x="200" y="275" text-anchor="middle" font-size="10">path stroke</text>
+  
+  <!-- Both fill and stroke -->
+  <rect id="color6" x="270" y="180" width="80" height="70" fill="#f39c12" stroke="#333" stroke-width="3">
+    <animate attributeName="fill" from="#f39c12" to="#3498db" dur="2s" begin="0s" fill="freeze"/>
+    <animate attributeName="stroke" from="#333" to="#e74c3c" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="310" y="275" text-anchor="middle" font-size="10">both</text>
+</svg>

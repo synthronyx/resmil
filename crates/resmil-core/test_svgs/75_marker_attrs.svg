@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#e94560"/>
+      <animate attributeName="markerWidth" values="6;14" dur="2s" fill="freeze"/>
+    </marker>
+  </defs>
+  <polyline points="30,240 130,240 130,120 260,120 260,200 370,200" fill="none" stroke="#0f3460" stroke-width="3" marker-start="url(#arr)" marker-mid="url(#arr)" marker-end="url(#arr)"/>
+  <line x1="30" y1="270" x2="370" y2="270" stroke="#2e9e6b" stroke-width="2" marker-end="url(#arr)"/>
+</svg>

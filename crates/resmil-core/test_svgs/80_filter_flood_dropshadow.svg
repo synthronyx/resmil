@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f5f5f5"/>
+  <defs>
+    <filter id="ff-flood" x="20" y="40" width="140" height="110" filterUnits="userSpaceOnUse">
+      <feFlood flood-color="#e94560" flood-opacity="0.85">
+        <animate attributeName="flood-color" values="#e94560;#4a90d9" dur="2s" fill="freeze"/>
+        <animate attributeName="flood-opacity" values="0.4;0.9" dur="2s" fill="freeze"/>
+      </feFlood>
+    </filter>
+    <filter id="ff-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="6" dy="6" stdDeviation="4" flood-color="#0f3460" flood-opacity="0.7">
+        <animate attributeName="dx" values="2;10" dur="2s" fill="freeze"/>
+        <animate attributeName="dy" values="2;10" dur="2s" fill="freeze"/>
+      </feDropShadow>
+    </filter>
+  </defs>
+  <rect x="30" y="50" width="120" height="90" fill="#f5c542" filter="url(#ff-flood)"/>
+  <rect x="220" y="60" width="120" height="90" rx="12" fill="#2e9e6b" filter="url(#ff-shadow)"/>
+  <circle cx="120" cy="225" r="35" fill="#4a90d9" filter="url(#ff-shadow)"/>
+  <text x="200" y="290" text-anchor="middle" font-family="Liberation Sans" font-size="14" fill="#333">feFlood + animated attrs, feDropShadow</text>
+</svg>

@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f0f0f0"/>
+  <text x="200" y="30" text-anchor="middle" font-size="16" fill="#333">Test 18: Moving Arrow</text>
+  
+  <defs>
+    <!-- Arrow marker -->
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#e74c3c"/>
+    </marker>
+    
+    <!-- Visible paths -->
+    <path id="straightPath" d="M 30 80 L 180 80" fill="none" stroke="#ddd" stroke-width="2"/>
+    <path id="curvePath" d="M 220 80 Q 280 40 340 80 Q 360 100 340 120" fill="none" stroke="#ddd" stroke-width="2"/>
+    <path id="zigzagPath" d="M 30 180 L 80 220 L 130 180 L 180 220" fill="none" stroke="#ddd" stroke-width="2"/>
+    <path id="circlePath" d="M 280 200 A 40 40 0 1 1 280 199.9" fill="none" stroke="#ddd" stroke-width="2"/>
+  </defs>
+  
+  <!-- Show paths -->
+  <use href="#straightPath"/>
+  <use href="#curvePath"/>
+  <use href="#zigzagPath"/>
+  <use href="#circlePath"/>
+  
+  <!-- Arrow moving on straight path -->
+  <polygon id="arrow1" points="-8,-5 8,0 -8,5" fill="#3498db">
+    <animateMotion dur="2s" begin="0s" fill="freeze" rotate="auto">
+      <mpath href="#straightPath"/>
+    </animateMotion>
+  </polygon>
+  <text x="105" y="105" font-size="10" text-anchor="middle">straight</text>
+  
+  <!-- Arrow on curved path with auto-rotate -->
+  <polygon id="arrow2" points="-8,-5 8,0 -8,5" fill="#e74c3c">
+    <animateMotion dur="2s" begin="0s" fill="freeze" rotate="auto">
+      <mpath href="#curvePath"/>
+    </animateMotion>
+  </polygon>
+  <text x="280" y="140" font-size="10" text-anchor="middle">curve+rotate</text>
+  
+  <!-- Arrow on zigzag -->
+  <polygon id="arrow3" points="-8,-5 8,0 -8,5" fill="#2ecc71">
+    <animateMotion dur="3s" begin="0s" fill="freeze" rotate="auto">
+      <mpath href="#zigzagPath"/>
+    </animateMotion>
+  </polygon>
+  <text x="105" y="245" font-size="10" text-anchor="middle">zigzag</text>
+  
+  <!-- Arrow on circle path -->
+  <polygon id="arrow4" points="-8,-5 8,0 -8,5" fill="#9b59b6">
+    <animateMotion dur="3s" begin="0s" fill="freeze" rotate="auto">
+      <mpath href="#circlePath"/>
+    </animateMotion>
+  </polygon>
+  <text x="280" y="260" font-size="10" text-anchor="middle">circle</text>
+  
+  <!-- Arrow with translate (no motion path) -->
+  <g transform="translate(30, 270)">
+    <polygon id="arrow5" points="-8,-5 8,0 -8,5" fill="#f39c12">
+      <animateTransform attributeName="transform" type="translate" from="0,0" to="150,0" dur="2s" begin="0s" fill="freeze"/>
+    </polygon>
+  </g>
+  <text x="105" y="290" font-size="10" text-anchor="middle">translate only</text>
+</svg>

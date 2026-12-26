@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f0f0f0"/>
+  <text x="200" y="30" text-anchor="middle" font-size="16" fill="#333">Test 08: Skew Animation</text>
+  
+  <!-- SkewX -->
+  <g transform="translate(70, 100)">
+    <rect id="skew1" x="-30" y="-30" width="60" height="60" fill="#3498db">
+      <animateTransform attributeName="transform" type="skewX" from="0" to="30" dur="2s" begin="0s" fill="freeze"/>
+    </rect>
+  </g>
+  <text x="70" y="150" font-size="10" text-anchor="middle">skewX 30°</text>
+  
+  <!-- SkewY -->
+  <g transform="translate(200, 100)">
+    <rect id="skew2" x="-30" y="-30" width="60" height="60" fill="#e74c3c">
+      <animateTransform attributeName="transform" type="skewY" from="0" to="30" dur="2s" begin="0s" fill="freeze"/>
+    </rect>
+  </g>
+  <text x="200" y="150" font-size="10" text-anchor="middle">skewY 30°</text>
+  
+  <!-- Negative skew -->
+  <g transform="translate(330, 100)">
+    <rect id="skew3" x="-30" y="-30" width="60" height="60" fill="#2ecc71">
+      <animateTransform attributeName="transform" type="skewX" from="0" to="-30" dur="2s" begin="0s" fill="freeze"/>
+    </rect>
+  </g>
+  <text x="330" y="150" font-size="10" text-anchor="middle">skewX -30°</text>
+  
+  <!-- SkewX with keyframes -->
+  <g transform="translate(70, 230)">
+    <rect id="skew4" x="-30" y="-30" width="60" height="60" fill="#9b59b6">
+      <animateTransform attributeName="transform" type="skewX" values="0;20;-20;0" dur="3s" begin="0s" fill="freeze"/>
+    </rect>
+  </g>
+  <text x="70" y="280" font-size="10" text-anchor="middle">keyframes</text>
+  
+  <!-- SkewY with delay -->
+  <g transform="translate(200, 230)">
+    <rect id="skew5" x="-30" y="-30" width="60" height="60" fill="#f39c12">
+      <animateTransform attributeName="transform" type="skewY" from="0" to="25" dur="1s" begin="1s" fill="freeze"/>
+    </rect>
+  </g>
+  <text x="200" y="280" font-size="10" text-anchor="middle">delay 1s</text>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="0 0 400 300">
+  <path fill="#e94560" stroke="#fff" stroke-width="2"
+        d="M120 80 Q 200 30 280 80 L 280 220 Q 200 260 120 220 Z">
+    <animate attributeName="d" dur="2s" calcMode="paced" fill="freeze"
+             values="M120 80 Q 200 30 280 80 L 280 220 Q 200 260 120 220 Z;
+                     M125 85 Q 200 150 275 85 L 275 215 Q 200 140 125 215 Z;
+                     M200 60 L 300 240 L 100 240 Z"/>
+  </path>
+  <path fill="none" stroke="#0f3460" stroke-width="4" d="M40 270 Q 200 240 360 270">
+    <animate attributeName="d" dur="2s" calcMode="paced" fill="freeze"
+             values="M40 270 Q 200 240 360 270;
+                     M40 270 Q 200 290 360 270;
+                     M40 270 Q 200 250 360 270"/>
+  </path>
+</svg>

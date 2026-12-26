@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f0f0f0"/>
+  <text x="200" y="30" text-anchor="middle" font-size="16" fill="#333">Test 16: Edge Cases</text>
+  
+  <!-- Zero duration -->
+  <rect id="edge1" x="30" y="50" width="40" height="40" fill="#3498db" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0s" begin="1s" fill="freeze"/>
+  </rect>
+  <text x="50" y="105" font-size="8" text-anchor="middle">dur=0</text>
+  
+  <!-- Very long duration -->
+  <rect id="edge2" x="90" y="50" width="40" height="40" fill="#e74c3c" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="10s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="110" y="105" font-size="8" text-anchor="middle">dur=10s</text>
+  
+  <!-- Negative begin (should not show) -->
+  <rect id="edge3" x="150" y="50" width="40" height="40" fill="#2ecc71" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="1s" begin="-1s" fill="freeze"/>
+  </rect>
+  <text x="170" y="105" font-size="8" text-anchor="middle">begin=-1s</text>
+  
+  <!-- Very small values -->
+  <rect id="edge4" x="210" y="50" width="40" height="40" fill="#9b59b6">
+    <animate attributeName="opacity" from="0.001" to="0.999" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="230" y="105" font-size="8" text-anchor="middle">tiny vals</text>
+  
+  <!-- Fractional timing -->
+  <rect id="edge5" x="270" y="50" width="40" height="40" fill="#f39c12" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.333s" begin="0.666s" fill="freeze"/>
+  </rect>
+  <text x="290" y="105" font-size="8" text-anchor="middle">fractional</text>
+  
+  <!-- Large translate values -->
+  <rect id="edge7" x="30" y="130" width="30" height="30" fill="#3498db">
+    <animateTransform attributeName="transform" type="translate" from="0,0" to="200,0" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="50" y="175" font-size="8" text-anchor="middle">big trans</text>
+  
+  <!-- Multiple same-attribute animations -->
+  <rect id="edge8" x="280" y="130" width="40" height="40" fill="#e74c3c" opacity="0">
+    <animate attributeName="opacity" from="0" to="0.5" dur="1s" begin="0s" fill="freeze"/>
+    <animate attributeName="opacity" from="0.5" to="1" dur="1s" begin="1s" fill="freeze"/>
+  </rect>
+  <text x="300" y="185" font-size="8" text-anchor="middle">sequential</text>
+  
+  <!-- Transform without cx/cy -->
+  <g transform="translate(70, 230)">
+    <rect id="edge9" x="-20" y="-20" width="40" height="40" fill="#2ecc71">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="45" dur="2s" begin="0s" fill="freeze"/>
+    </rect>
+  </g>
+  <text x="70" y="275" font-size="8" text-anchor="middle">rotate no cx</text>
+  
+  <!-- Empty values attribute -->
+  <rect id="edge10" x="130" y="210" width="40" height="40" fill="#9b59b6" opacity="1">
+    <animate attributeName="opacity" from="1" to="0" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="150" y="265" font-size="8" text-anchor="middle">fade out</text>
+  
+  <!-- repeatCount="indefinite" - should loop -->
+  <rect id="edge11" x="200" y="210" width="30" height="30" fill="#f39c12">
+    <animate attributeName="opacity" from="1" to="0.3" dur="0.5s" begin="0s" repeatCount="indefinite"/>
+  </rect>
+  <text x="215" y="255" font-size="8" text-anchor="middle">repeat</text>
+  
+  <!-- repeatCount specific number -->
+  <rect id="edge12" x="260" y="210" width="30" height="30" fill="#1abc9c">
+    <animateTransform attributeName="transform" type="rotate" from="0 275 225" to="360 275 225" dur="1s" begin="0s" repeatCount="3" fill="freeze"/>
+  </rect>
+  <text x="275" y="255" font-size="8" text-anchor="middle">repeat 3x</text>
+</svg>

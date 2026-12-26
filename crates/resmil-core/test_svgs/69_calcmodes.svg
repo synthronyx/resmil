@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="0 0 400 300">
+  <rect x="0" y="30" width="30" height="30" fill="#e94560">
+    <animate attributeName="x" values="0;320" keyTimes="0;1" keySplines="0.1 0.9 0.2 0.1" calcMode="spline" dur="2s" fill="freeze"/>
+  </rect>
+  <rect x="20" y="110" width="80" height="60" fill="#0000ff">
+    <animate attributeName="fill" values="#0000ff;#00ff00;#ff0000" dur="2s" calcMode="discrete" fill="freeze"/>
+  </rect>
+  <circle r="16" cy="230" fill="#f5c542">
+    <animate attributeName="cx" values="16;370" dur="2s" fill="freeze"/>
+  </circle>
+</svg>

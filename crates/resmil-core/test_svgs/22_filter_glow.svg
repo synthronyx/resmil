@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <!-- Soft glow filter -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="640" height="360" fill="#0d0d0d"/>
+  
+  <!-- Glowing text -->
+  <text id="glow_text" x="320" y="180" text-anchor="middle" font-family="Arial" font-size="72" font-weight="bold" fill="#00ff88" filter="url(#glow)">
+    GLOW
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="1" fill="freeze"/>
+  </text>
+  
+  <!-- Label -->
+  <text x="320" y="320" text-anchor="middle" font-family="Arial" font-size="20" fill="#666">
+    Glow Effect (multi-merge blur)
+  </text>
+</svg>

@@ -1,0 +1,6 @@
+# Pinned toolchain: `skia-safe` 0.159 needs >= 1.91, and pinning keeps
+# `cargo clippy -D warnings` (our CI gate) stable instead of picking up a new
+# lint on every Rust release. Bump deliberately.
+[toolchain]
+channel = "1.91.1"
+components = ["clippy", "rustfmt"]

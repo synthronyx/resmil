@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f5f5f5"/>
+  <text x="30" y="60" font-family="Liberation Sans" font-size="20" fill="#e94560" word-spacing="4">word spacing sample
+    <animate attributeName="word-spacing" values="2;14" dur="2s" fill="freeze"/>
+  </text>
+  <text x="30" y="115" font-family="Liberation Sans" font-size="18" fill="#4a90d9" text-decoration="underline line-through">decorated text</text>
+  <text x="30" y="165" font-family="Liberation Sans" font-size="18" fill="#2e9e6b" letter-spacing="3">letter spacing
+    <animate attributeName="letter-spacing" values="2;8" dur="2s" fill="freeze"/>
+  </text>
+  <text x="370" y="215" font-family="Liberation Sans" font-size="18" fill="#0f3460" text-anchor="end">right anchored</text>
+  <text x="30" y="260" font-family="Liberation Sans" font-size="18" fill="#f5c542" baseline-shift="-4">baseline shift</text>
+  <text x="200" y="290" text-anchor="middle" font-family="Liberation Sans" font-size="14" fill="#333">word-spacing, decoration, letter-spacing, anchor, baseline-shift</text>
+</svg>

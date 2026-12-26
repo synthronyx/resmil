@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+    <defs>
+        <!-- Subtle Whiteboard Grain Texture (Resvg Safe) -->
+        <pattern id="whiteboard_grain" width="160" height="160" patternUnits="userSpaceOnUse">
+            <path d="M10,10 Q40,20 80,10 T150,10" stroke="#f1eee7" fill="none" stroke-width="0.8" opacity="0.6"/>
+            <path d="M0,80 Q45,65 80,80 T160,80" stroke="#f1eee7" fill="none" stroke-width="0.8" opacity="0.6"/>
+            <circle cx="25" cy="40" r="1" fill="#e8e4db" opacity="0.7"/>
+            <circle cx="130" cy="120" r="1.5" fill="#e8e4db" opacity="0.7"/>
+            <circle cx="85" cy="35" r="0.8" fill="#e8e4db" opacity="0.7"/>
+            <circle cx="145" cy="25" r="1.2" fill="#e8e4db" opacity="0.7"/>
+            <circle cx="50" cy="140" r="1" fill="#e8e4db" opacity="0.7"/>
+        </pattern>
+
+        <!-- Whiteboard Matte Vignette -->
+        <radialGradient id="vignette" cx="50%" cy="50%" r="75%">
+            <stop offset="60%" stop-color="#fcfbf8"/>
+            <stop offset="100%" stop-color="#ebe6da"/>
+        </radialGradient>
+
+        <!-- Luminous Yellow Glow for Hypotenuse Highlight -->
+        <filter id="glow" x="700" y="300" width="600" height="500" filterUnits="userSpaceOnUse">
+            <feGaussianBlur stdDeviation="10" result="blur1" />
+            <feGaussianBlur stdDeviation="20" result="blur2" />
+            <feMerge>
+                <feMergeNode in="blur2" />
+                <feMergeNode in="blur1" />
+                <feMergeNode in="SourceGraphic" />
+            </feMerge>
+        </filter>
+
+        <!-- ClipPaths for animating the dashed construction lines -->
+        <clipPath id="clip_dash_a">
+            <circle cx="800" cy="420" r="0">
+                <animate attributeName="r" to="260" begin="0s" dur="0.8s" fill="freeze"/>
+            </circle>
+        </clipPath>
+        <clipPath id="clip_dash_b">
+            <circle cx="800" cy="660" r="0">
+                <animate attributeName="r" to="340" begin="0.8s" dur="0.8s" fill="freeze"/>
+            </circle>
+        </clipPath>
+        <clipPath id="clip_dash_c">
+            <circle cx="1120" cy="660" r="0">
+                <animate attributeName="r" to="420" begin="1.6s" dur="1.0s" fill="freeze"/>
+            </circle>
+        </clipPath>
+    </defs>
+
+    <g id="camera_root">
+        <!-- Background Canvas -->
+        <rect id="whiteboard_base" width="1920" height="1080" fill="url(#vignette)" />
+        <rect id="whiteboard_texture" width="1920" height="1080" fill="url(#whiteboard_grain)" />
+
+        <!-- Highlight Layer (Drawn behind the solid strokes) -->
+        <g id="highlight_layer">
+            <path id="hypotenuse_highlight" d="M 1120 660 L 800 420" stroke="#ffea00" stroke-width="24" stroke-linecap="round" fill="none" opacity="0" filter="url(#glow)">
+                <!-- Pulse begins exactly at 7375ms -->
+                <animate attributeName="opacity" 
+                         values="0; 0.9; 0.4; 0.9; 0.4; 0.9; 0.6" 
+                         keyTimes="0; 0.15; 0.3; 0.45; 0.6; 0.8; 1" 
+                         begin="7.375s" dur="4.5s" fill="freeze"/>
+            </path>
+        </g>
+
+        <!-- Dynamic Square Fills (Fade in after strokes to represent area) -->
+        <g id="square_areas" opacity="0">
+            <animate attributeName="opacity" to="1" begin="13.2s" dur="1.2s" fill="freeze"/>
+            <polygon id="area_a" points="800,420 560,420 560,660 800,660" fill="rgba(235, 85, 85, 0.12)" />
+            <polygon id="area_b" points="800,660 800,980 1120,980 1120,660" fill="rgba(65, 135, 235, 0.12)" />
+            <polygon id="area_c" points="1120,660 1360,340 1040,100 800,420" fill="rgba(245, 185, 45, 0.18)" />
+        </g>
+
+        <!-- Square Outlines (Begin drawing exactly at 11940ms) -->
+        <g id="square_outlines" stroke="#222" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+            <!-- Perimeter A: 240 * 3 = 720 -->
+            <path id="square_stroke_a" d="M 800 420 L 560 420 L 560 660 L 800 660" stroke-dasharray="720" stroke-dashoffset="720">
+                <animate attributeName="stroke-dashoffset" to="0" begin="11.94s" dur="1.2s" fill="freeze" />
+            </path>
+            <!-- Perimeter B: 320 * 3 = 960 -->
+            <path id="square_stroke_b" d="M 800 660 L 800 980 L 1120 980 L 1120 660" stroke-dasharray="960" stroke-dashoffset="960">
+                <animate attributeName="stroke-dashoffset" to="0" begin="11.94s" dur="1.2s" fill="freeze" />
+            </path>
+            <!-- Perimeter C: 400 * 3 = 1200 -->
+            <path id="square_stroke_c" d="M 1120 660 L 1360 340 L 1040 100 L 800 420" stroke-dasharray="1200" stroke-dashoffset="1200">
+                <animate attributeName="stroke-dashoffset" to="0" begin="11.94s" dur="1.2s" fill="freeze" />
+            </path>
+        </g>
+
+        <!-- Triangle Construction Sequence -->
+        <g id="triangle_construction">
+            <!-- Dashed Construction Lines -->
+            <g id="dashed_lines" stroke="#777" stroke-width="3" stroke-dasharray="12, 12" stroke-linecap="round" fill="none">
+                <path id="dash_a" d="M 800 420 L 800 660" clip-path="url(#clip_dash_a)" />
+                <path id="dash_b" d="M 800 660 L 1120 660" clip-path="url(#clip_dash_b)" />
+                <path id="dash_c" d="M 1120 660 L 800 420" clip-path="url(#clip_dash_c)" />
+            </g>
+
+            <!-- Bold Black Marker Strokes (Solidifying) -->
+            <g id="solid_lines" stroke="#111" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                <path id="solid_a" d="M 800 420 L 800 660" stroke-dasharray="240" stroke-dashoffset="240">
+                    <animate attributeName="stroke-dashoffset" to="0" begin="2.6s" dur="0.4s" fill="freeze" />
+                </path>
+                <path id="solid_b" d="M 800 660 L 1120 660" stroke-dasharray="320" stroke-dashoffset="320">
+                    <animate attributeName="stroke-dashoffset" to="0" begin="3.0s" dur="0.5s" fill="freeze" />
+                </path>
+                <path id="solid_c" d="M 1120 660 L 800 420" stroke-dasharray="400" stroke-dashoffset="400">
+                    <animate attributeName="stroke-dashoffset" to="0" begin="3.5s" dur="0.6s" fill="freeze" />
+                </path>
+            </g>
+
+            <!-- Right Angle Marker -->
+            <path id="right_angle" d="M 800 615 L 845 615 L 845 660" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0">
+                <animate attributeName="opacity" to="1" begin="4.2s" dur="0.4s" fill="freeze" />
+            </path>
+        </g>
+
+        <!-- Clean Handwritten Labels -->
+        <g id="triangle_labels" font-family="'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', 'Caveat', cursive, sans-serif" font-size="44" font-weight="bold" font-style="italic" fill="#1a1a1a" opacity="0">
+            <animate attributeName="opacity" to="1" begin="4.6s" dur="0.6s" fill="freeze" />
+            
+            <text id="label_a" x="750" y="550" text-anchor="end" dominant-baseline="middle">a</text>
+            <text id="label_b" x="960" y="715" text-anchor="middle" dominant-baseline="middle">b</text>
+            <text id="label_c" x="980" y="520" text-anchor="start" dominant-baseline="middle">c</text>
+        </g>
+
+        <!-- Final Mathematical Equation (Begins exactly at 15070ms) -->
+        <g id="pythagorean_equation" font-family="'Courier New', Courier, monospace, sans-serif" font-size="64" font-weight="bold" fill="#111" text-anchor="middle" dominant-baseline="middle">
+            <!-- Typewriter snap effect using perfectly timed opacity reveals -->
+            <text x="815" y="1040" opacity="0">
+                a²
+                <animate attributeName="opacity" to="1" begin="15.07s" dur="0.01s" fill="freeze"/>
+            </text>
+            <text x="895" y="1040" opacity="0">
+                +
+                <animate attributeName="opacity" to="1" begin="15.35s" dur="0.01s" fill="freeze"/>
+            </text>
+            <text x="975" y="1040" opacity="0">
+                b²
+                <animate attributeName="opacity" to="1" begin="15.63s" dur="0.01s" fill="freeze"/>
+            </text>
+            <text x="1055" y="1040" opacity="0">
+                =
+                <animate attributeName="opacity" to="1" begin="15.91s" dur="0.01s" fill="freeze"/>
+            </text>
+            <text x="1135" y="1040" opacity="0">
+                c²
+                <animate attributeName="opacity" to="1" begin="16.19s" dur="0.01s" fill="freeze"/>
+            </text>
+        </g>
+    </g>
+</svg>

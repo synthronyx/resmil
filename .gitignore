@@ -1,0 +1,15 @@
+target/
+*.py
+tests/
+test_outputs
+*.mp4
+examples
+usvg-latest-fork
+test_outputs_browser
+test_outputs_browser_resmil
+test_outputs_browser_diff
+!scripts/test_phase*.py
+!scripts/check_parity.py
+test_outputs_skia/
+test_outputs_skia_gpu/
+test_outputs_benchmark/

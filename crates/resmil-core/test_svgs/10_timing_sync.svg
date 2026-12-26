@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f0f0f0"/>
+  <text x="200" y="30" text-anchor="middle" font-size="16" fill="#333">Test 10: Timing &amp; Sync</text>
+  
+  <!-- Simple begin delay -->
+  <rect id="time1" x="30" y="50" width="50" height="30" fill="#3498db" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="55" y="95" font-size="8" text-anchor="middle">begin=0s</text>
+  
+  <rect id="time2" x="90" y="50" width="50" height="30" fill="#e74c3c" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.5s" fill="freeze"/>
+  </rect>
+  <text x="115" y="95" font-size="8" text-anchor="middle">begin=0.5s</text>
+  
+  <rect id="time3" x="150" y="50" width="50" height="30" fill="#2ecc71" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1s" fill="freeze"/>
+  </rect>
+  <text x="175" y="95" font-size="8" text-anchor="middle">begin=1s</text>
+  
+  <rect id="time4" x="210" y="50" width="50" height="30" fill="#f39c12" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.5s" fill="freeze"/>
+  </rect>
+  <text x="235" y="95" font-size="8" text-anchor="middle">begin=1.5s</text>
+  
+  <rect id="time5" x="270" y="50" width="50" height="30" fill="#9b59b6" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="2s" fill="freeze"/>
+  </rect>
+  <text x="295" y="95" font-size="8" text-anchor="middle">begin=2s</text>
+  
+  <rect id="time6" x="330" y="50" width="50" height="30" fill="#1abc9c" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="2.5s" fill="freeze"/>
+  </rect>
+  <text x="355" y="95" font-size="8" text-anchor="middle">begin=2.5s</text>
+
+  <!-- Different durations -->
+  <rect id="dur1" x="30" y="120" width="100" height="20" fill="#3498db" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="80" y="155" font-size="8" text-anchor="middle">dur=0.5s</text>
+  
+  <rect id="dur2" x="140" y="120" width="100" height="20" fill="#e74c3c" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="190" y="155" font-size="8" text-anchor="middle">dur=1s</text>
+  
+  <rect id="dur3" x="250" y="120" width="100" height="20" fill="#2ecc71" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="300" y="155" font-size="8" text-anchor="middle">dur=2s</text>
+  
+  <!-- Syncbase references -->
+  <rect id="sync1" x="30" y="180" width="60" height="40" fill="#f39c12" opacity="0">
+    <animate id="anim1" attributeName="opacity" from="0" to="1" dur="1s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="60" y="235" font-size="8" text-anchor="middle">first</text>
+  
+  <rect id="sync2" x="110" y="180" width="60" height="40" fill="#9b59b6" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="1s" begin="anim1.end" fill="freeze"/>
+  </rect>
+  <text x="140" y="235" font-size="8" text-anchor="middle">.end sync</text>
+  
+  <rect id="sync3" x="190" y="180" width="60" height="40" fill="#1abc9c" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="1s" begin="anim1.end+0.5s" fill="freeze"/>
+  </rect>
+  <text x="220" y="235" font-size="8" text-anchor="middle">.end+0.5s</text>
+
+  <!-- fill="remove" vs "freeze" -->
+  <rect id="fill1" x="30" y="250" width="60" height="30" fill="#e74c3c">
+    <animate attributeName="opacity" from="1" to="0.5" dur="1s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="60" y="295" font-size="8" text-anchor="middle">freeze</text>
+  
+  <rect id="fill2" x="110" y="250" width="60" height="30" fill="#3498db">
+    <animate attributeName="opacity" from="1" to="0.5" dur="1s" begin="0s" fill="remove"/>
+  </rect>
+  <text x="140" y="295" font-size="8" text-anchor="middle">remove</text>
+</svg>

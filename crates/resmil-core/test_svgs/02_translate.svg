@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f0f0f0"/>
+  <text x="200" y="30" text-anchor="middle" font-size="16" fill="#333">Test 02: Translate Animation</text>
+  
+  <!-- Horizontal translate -->
+  <rect id="trans1" x="20" y="60" width="40" height="40" fill="#3498db">
+    <animateTransform attributeName="transform" type="translate" from="0,0" to="100,0" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="70" y="120" font-size="10">X: 0→100</text>
+  
+  <!-- Vertical translate -->
+  <rect id="trans2" x="200" y="60" width="40" height="40" fill="#e74c3c">
+    <animateTransform attributeName="transform" type="translate" from="0,0" to="0,80" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="220" y="55" font-size="10">Y: 0→80</text>
+  
+  <!-- Diagonal translate -->
+  <rect id="trans3" x="300" y="60" width="40" height="40" fill="#2ecc71">
+    <animateTransform attributeName="transform" type="translate" from="0,0" to="50,50" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="320" y="55" font-size="10">XY</text>
+  
+  <!-- Negative translate -->
+  <rect id="trans4" x="150" y="200" width="40" height="40" fill="#9b59b6">
+    <animateTransform attributeName="transform" type="translate" from="0,0" to="-50,0" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="170" y="260" font-size="10">X: 0→-50</text>
+  
+  <!-- Translate with values (multi-step) -->
+  <rect id="trans5" x="250" y="200" width="40" height="40" fill="#f39c12">
+    <animateTransform attributeName="transform" type="translate" values="0,0;50,0;50,50;0,50;0,0" dur="3s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="270" y="260" font-size="10">square</text>
+</svg>

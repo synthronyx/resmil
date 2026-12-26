@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="0 0 400 300">
+  <!-- multi-begin + restart, syncbase .end, end condition -->
+  <rect x="20" y="20" width="70" height="70" fill="#e94560" opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="1s" begin="0s;1.5s" fill="remove"/>
+  </rect>
+  <rect x="120" y="20" width="70" height="70" fill="#0f3460" opacity="0">
+    <animate id="sb" attributeName="opacity" values="0;1" dur="1s" begin="0s;1.5s" restart="never" fill="remove"/>
+  </rect>
+  <rect x="220" y="20" width="70" height="70" fill="#2e9e6b" opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="1s" begin="sb.end+0s;3s" fill="remove"/>
+  </rect>
+  <rect x="20" y="150" width="40" height="40" fill="#f5c542">
+    <animate attributeName="x" values="20;320" dur="3s" end="1.2s" fill="freeze"/>
+  </rect>
+  <circle cx="70" cy="240" r="20" fill="#7b4fd0">
+    <animate attributeName="cy" values="240;120" dur="1s" begin="0.5s" restart="whenNotActive" repeatCount="indefinite" fill="freeze"/>
+  </circle>
+</svg>

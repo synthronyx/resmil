@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <filter id="diffuse" x="-30%" y="-30%" width="160%" height="160%">
+      <feDiffuseLighting in="SourceAlpha" lighting-color="rgb(255,240,200)" surfaceScale="2" diffuseConstant="1.2">
+        <fePointLight x="90" y="90" z="90"/>
+      </feDiffuseLighting>
+    </filter>
+    <filter id="specular" x="-30%" y="-30%" width="160%" height="160%">
+      <feSpecularLighting in="SourceAlpha" lighting-color="rgb(200,220,255)" surfaceScale="2.5" specularConstant="1.1" specularExponent="14">
+        <feDistantLight azimuth="235" elevation="55"/>
+      </feSpecularLighting>
+    </filter>
+    <filter id="spot" x="-30%" y="-30%" width="160%" height="160%">
+      <feDiffuseLighting in="SourceAlpha" lighting-color="rgb(255,255,255)" surfaceScale="1.5">
+        <feSpotLight x="300" y="40" z="140" pointsAtX="300" pointsAtY="150" pointsAtZ="0" specularExponent="2" limitingConeAngle="35"/>
+      </feDiffuseLighting>
+    </filter>
+  </defs>
+  <circle cx="110" cy="140" r="80" fill="#777" filter="url(#diffuse)"/>
+  <circle cx="290" cy="140" r="80" fill="#777" filter="url(#specular)"/>
+  <rect x="230" y="210" width="140" height="60" fill="#777" filter="url(#spot)"/>
+</svg>

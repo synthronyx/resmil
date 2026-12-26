@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f5f5f5"/>
+  <defs>
+    <filter id="fb-multiply" x="0" y="0" width="100%" height="100%">
+      <feFlood flood-color="#4a90d9" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg" mode="multiply"/>
+    </filter>
+    <filter id="fb-screen" x="0" y="0" width="100%" height="100%">
+      <feFlood flood-color="#e94560" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg" mode="screen"/>
+    </filter>
+    <filter id="fb-difference" x="0" y="0" width="100%" height="100%">
+      <feFlood flood-color="#2e9e6b" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg" mode="difference"/>
+    </filter>
+  </defs>
+  <rect x="35" y="55" width="90" height="90" fill="#f5c542" filter="url(#fb-multiply)">
+    <animate attributeName="width" from="70" to="100" dur="2s" fill="freeze"/>
+  </rect>
+  <rect x="155" y="55" width="90" height="90" fill="#f5c542" filter="url(#fb-screen)"/>
+  <rect x="275" y="55" width="90" height="90" fill="#f5c542" filter="url(#fb-difference)"/>
+  <circle cx="200" cy="220" r="45" fill="#0f3460" filter="url(#fb-multiply)"/>
+  <text x="200" y="290" text-anchor="middle" font-family="Liberation Sans" font-size="14" fill="#333">feBlend multiply / screen / difference</text>
+</svg>

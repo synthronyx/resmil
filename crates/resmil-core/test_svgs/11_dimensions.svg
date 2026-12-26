@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f0f0f0"/>
+  <text x="200" y="30" text-anchor="middle" font-size="16" fill="#333">Test 11: Dimension Animation</text>
+  
+  <!-- Width animation -->
+  <rect id="dim1" x="30" y="60" width="50" height="50" fill="#3498db">
+    <animate attributeName="width" from="50" to="150" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="80" y="130" font-size="10" text-anchor="middle">width 50→150</text>
+  
+  <!-- Height animation -->
+  <rect id="dim2" x="200" y="60" width="50" height="50" fill="#e74c3c">
+    <animate attributeName="height" from="50" to="100" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="225" y="180" font-size="10" text-anchor="middle">height 50→100</text>
+  
+  <!-- Both width and height -->
+  <rect id="dim3" x="300" y="60" width="30" height="30" fill="#2ecc71">
+    <animate attributeName="width" from="30" to="80" dur="2s" begin="0s" fill="freeze"/>
+    <animate attributeName="height" from="30" to="80" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="340" y="160" font-size="10" text-anchor="middle">both</text>
+  
+  <!-- X position -->
+  <rect id="dim4" x="30" y="180" width="40" height="40" fill="#9b59b6">
+    <animate attributeName="x" from="30" to="130" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="80" y="240" font-size="10" text-anchor="middle">x position</text>
+  
+  <!-- Y position -->
+  <rect id="dim5" x="200" y="180" width="40" height="40" fill="#f39c12">
+    <animate attributeName="y" from="180" to="240" dur="2s" begin="0s" fill="freeze"/>
+  </rect>
+  <text x="220" y="295" font-size="10" text-anchor="middle">y position</text>
+  
+  <!-- Circle radius -->
+  <circle id="dim6" cx="340" cy="220" r="20" fill="#1abc9c">
+    <animate attributeName="r" from="20" to="50" dur="2s" begin="0s" fill="freeze"/>
+  </circle>
+  <text x="340" y="290" font-size="10" text-anchor="middle">radius</text>
+</svg>

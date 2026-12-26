@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f5f5f5"/>
+  <defs>
+    <filter id="fi-data" x="0" y="0" width="400" height="300" filterUnits="userSpaceOnUse">
+      <feImage href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKElEQVR4nGN86ZrwnwEJJHpXInMZmBgIAMoVMH496oTiBsubmvR2AwDL3wf3DwLw5gAAAABJRU5ErkJggg==" x="40" y="40" width="120" height="120" preserveAspectRatio="xMidYMid slice"/>
+    </filter>
+    <filter id="fi-tile" x="0" y="0" width="400" height="300" filterUnits="userSpaceOnUse">
+      <feImage href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKElEQVR4nGN86ZrwnwEJJHpXInMZmBgIAMoVMH496oTiBsubmvR2AwDL3wf3DwLw5gAAAABJRU5ErkJggg==" x="200" y="40" width="60" height="60" preserveAspectRatio="none" result="img"/>
+      <feTile in="img"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="200" height="200" filter="url(#fi-data)">
+    <animate attributeName="opacity" values="0.4;1" dur="2s" fill="freeze"/>
+  </rect>
+  <rect x="200" y="0" width="200" height="200" filter="url(#fi-tile)"/>
+  <text x="200" y="270" text-anchor="middle" font-family="Liberation Sans" font-size="14" fill="#333">feImage embedded data + feTile</text>
+</svg>

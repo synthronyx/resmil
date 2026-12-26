@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Phase 2 regression: calcMode=paced is distance-weighted -->
+  <rect x="0" y="30" width="14" height="14" fill="#e94560">
+    <animate attributeName="x" values="0;270;300" dur="2s" calcMode="paced" fill="freeze"/>
+  </rect>
+  <rect x="20" y="120" width="80" height="50" fill="#0f3460">
+    <animate attributeName="opacity" values="0;0.9;1" dur="2s" calcMode="paced" fill="freeze"/>
+  </rect>
+  <circle cx="0" cy="220" r="16" fill="#000000">
+    <animate attributeName="fill" values="#000000;#ff0000;#ff6600" dur="2s" calcMode="paced" fill="freeze"/>
+    <animate attributeName="cx" values="20;290;320" dur="2s" calcMode="paced" fill="freeze"/>
+  </circle>
+</svg>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <path id="mpath1" d="M40 250 Q 200 40 360 250" fill="none"/>
+  </defs>
+  <path d="M40 250 Q 200 40 360 250" fill="none" stroke="#cccccc" stroke-width="2"/>
+  <rect x="-18" y="-8" width="36" height="16" fill="#e94560">
+    <animateMotion dur="2s" repeatCount="indefinite" rotate="auto" path="M40 250 Q 200 40 360 250"/>
+  </rect>
+  <rect x="-10" y="-10" width="20" height="20" fill="#0f3460">
+    <animateMotion dur="2s" repeatCount="indefinite" rotate="auto-reverse">
+      <mpath href="#mpath1"/>
+    </animateMotion>
+  </rect>
+</svg>
