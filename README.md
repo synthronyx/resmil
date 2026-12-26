@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/resmil.png" alt="Resmil" width="280" />
+<img src="https://raw.githubusercontent.com/synthronyx/resmil/main/public/resmil.png" alt="Resmil" width="280" />
 
 # Resmil
 
@@ -9,14 +9,14 @@
 *No headless browser. Direct Skia rendering to MP4 or PNG.*
 
 [![Crates.io](https://img.shields.io/crates/v/resmil.svg?style=flat-square&color=orange)](https://crates.io/crates/resmil)
-[![License: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-orange.svg?style=flat-square)](LICENSE)
+[![License: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-orange.svg?style=flat-square)](https://github.com/synthronyx/resmil/blob/main/LICENSE)
 [![Rust](https://img.shields.io/badge/rust-1.91%2B-lightgrey.svg?style=flat-square&logo=rust)](https://www.rust-lang.org)
 [![CI](https://img.shields.io/github/actions/workflow/status/synthronyx/resmil/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/synthronyx/resmil/actions)
 [![Frame SVG Cloud](https://img.shields.io/badge/hosted%20API-framesvg.dev-ea580c.svg?style=flat-square)](https://framesvg.dev)
 
 <br />
 
-<img src="public/showcase.gif" alt="examples/E04.svg rendered by Resmil (CPU)" width="720" />
+<img src="https://raw.githubusercontent.com/synthronyx/resmil/main/public/showcase.gif" alt="examples/E04.svg rendered by Resmil (CPU)" width="720" />
 
 <sub><code>examples/E04.svg</code> (17 CSS <code>@keyframes</code> + 2 SVG filters) — rendered to MP4 by <code>resmil</code> on CPU in <b>3.45s</b> (97 frames, 960×540 @ 24 FPS)</sub>
 
@@ -55,7 +55,7 @@ Most SVG-to-video pipelines break down in one of two ways:
 
 ## Speed Benchmark: Resmil (CPU) vs. Headless Chrome
 
-Measured **5.26× faster overall** across all 14 example SVGs in [`examples/`](examples/) (**420 frames total**).
+Measured **5.26× faster overall** across all 14 example SVGs in [`examples/`](https://github.com/synthronyx/resmil/tree/main/examples) (**420 frames total**).
 
 - **Hardware:** `AMD Ryzen 5 5600H with Radeon Graphics` (**12 threads**), Linux
 - **Settings:** `1280×720`, **30 frames per SVG** (`1.0s @ 30 FPS`, identical timestamps, PNG output)
@@ -89,11 +89,11 @@ Measured against **Chrome 159** on matched **Skia m159** (`skia-safe 0.159`) acr
 | --- | :---: |
 | `= 0` *(pixel-exact)* | **6 / 81** |
 | `≤ 1` | **32 / 81** |
-| `≤ 2` | **62 / 81** |
-| `≤ 4` | **77 / 81** |
+| `≤ 2` | **63 / 81** |
+| `≤ 4` | **78 / 81** |
 | `≤ 8` | **81 / 81** |
 
-- **Mean-of-mean RMSE:** `1.332` · **Median case mean:** `1.516`
+- **Mean-of-mean RMSE:** `1.322` · **Median case mean:** `1.516`
 - **No fixture exceeds RMSE 8.** Remaining deltas above `2` are primarily sub-pixel glyph edge antialiasing differences (outlined text vs. Chrome device text) and filter/composite edge AA.
 
 ---
@@ -127,6 +127,8 @@ cargo install resmil
 ```
 
 ### Install from source
+
+The `examples/` used below live in the repository; clone it to follow along.
 
 ```bash
 git clone https://github.com/synthronyx/resmil.git
@@ -210,16 +212,16 @@ examples/          # Starter animated SVGs
 ## Contributing
 
 Found an SVG that renders differently than in Chrome?
-Open an issue with the **smallest reproducing SVG** and expected output — minimized repros directly improve animation parity for everyone. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Open an issue with the **smallest reproducing SVG** and expected output — minimized repros directly improve animation parity for everyone. See [CONTRIBUTING.md](https://github.com/synthronyx/resmil/blob/main/CONTRIBUTING.md).
 
 ---
 
 ## License
 
-`resmil` is licensed under the **[GNU Affero General Public License v3.0 (`AGPL-3.0-only`)](LICENSE)**.
+`resmil` is licensed under the **[GNU Affero General Public License v3.0 (`AGPL-3.0-only`)](https://github.com/synthronyx/resmil/blob/main/LICENSE)**.
 
 - Free to read, modify, run, and self-host for open-source and internal use.
 - If you modify and offer it as a networked service, you must release your source under AGPL-3.0.
 - Need to embed `resmil` in closed-source software or a commercial hosted product? Commercial licensing is available via **[framesvg.dev/support](https://framesvg.dev/support)**.
 
-Third-party components retain their own licenses (`usvg-fork/` is MPL-2.0, Skia is BSD-3-Clause, `skia-safe` is MIT, and MP4 output uses your installed `ffmpeg` binary) — see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Third-party components retain their own licenses (`usvg-fork/` is MPL-2.0, Skia is BSD-3-Clause, `skia-safe` is MIT, and MP4 output uses your installed `ffmpeg` binary) — see [THIRD-PARTY-NOTICES.md](https://github.com/synthronyx/resmil/blob/main/THIRD-PARTY-NOTICES.md).

@@ -1,9 +1,7 @@
-//! Skia-based SVG renderer with GPU acceleration
+//! Skia-based CPU SVG renderer
 //!
-//! Walks a usvg tree and draws to a skia-safe Canvas/Surface.
+//! Walks a usvg tree and draws to a skia-safe raster Canvas/Surface.
 //! Supports:
-//! - CPU raster surface (default)
-//! - Skia CPU raster surface
 //! - Linear/Radial gradient fills and strokes (with ObjectBoundingBox)
 //! - SVG filter primitives (feGaussianBlur, feColorMatrix, feDropShadow, feOffset, feMerge, feFlood)
 //! - ClipPaths, Masks, opacity layers, dash arrays, patterns
@@ -105,7 +103,7 @@ pub fn render_tree_to_pixels_bg(
 }
 
 /// Render a usvg tree with per-frame state overlays applied at draw time.
-/// Used by the retained GPU path to avoid per-frame SVG mutation and usvg reparsing.
+/// Used by the retained cache path to avoid per-frame SVG mutation and usvg reparsing.
 pub fn render_tree_to_pixels_with_state(
     tree: &usvg::Tree,
     width: u32,
@@ -193,7 +191,7 @@ pub fn render_tree_to_surface_with_state_into_bg(
     surface.read_pixels(&image_info, out_pixels, row_bytes, (0, 0))
 }
 
-/// Render the usvg tree into an already-created Surface (CPU or GPU).
+/// Render the usvg tree into an already-created raster Surface.
 fn render_to_surface(
     surface: &mut Surface,
     tree: &usvg::Tree,

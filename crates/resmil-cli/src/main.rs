@@ -534,10 +534,6 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             }
         }
     };
-    let base_tree_cache = base_tree
-        .as_ref()
-        .map(resmil::skia_renderer::TreeRenderCache::build);
-
     let retained_plan = base_tree
         .as_ref()
         .map(|tree| resmil::scene::classify_retained_render(&timeline.primitives, tree));
