@@ -8,6 +8,7 @@
 
 *No headless browser. Direct Skia rendering to MP4 or PNG.*
 
+[![Crates.io](https://img.shields.io/crates/v/resmil.svg?style=flat-square&color=orange)](https://crates.io/crates/resmil)
 [![License: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-orange.svg?style=flat-square)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-1.91%2B-lightgrey.svg?style=flat-square&logo=rust)](https://www.rust-lang.org)
 [![CI](https://img.shields.io/github/actions/workflow/status/synthronyx/resmil/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/synthronyx/resmil/actions)
@@ -118,6 +119,12 @@ Measured against **Chrome 159** on matched **Skia m159** (`skia-safe 0.159`) acr
 ---
 
 ## Quick Start
+
+### Install from crates.io
+
+```bash
+cargo install resmil
+```
 
 ### Install from source
 
